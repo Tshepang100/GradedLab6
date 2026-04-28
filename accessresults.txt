@@ -1,0 +1,11 @@
+Access Validation Results
+=========================Result   : Successful
+Name     : Bontle
+Password : ***********
+ID Number: 245154873888
+-------------------------------------------
+Result   : Access Denied Invalid Data
+Name     : 12345
+Password : *******
+ID Number: 123456786
+-------------------------------------------

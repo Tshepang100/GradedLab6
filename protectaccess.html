@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protect Access</title>
+     <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f0f0f0;
+    }
+
+    fieldset {
+      border: 2px solid #333;
+      padding: 20px 30px;
+      background-color: #fff;
+      width: 320px;
+    }
+
+    label {
+      display: inline-block;
+      width: 90px;
+      background-color: #1a3e6e;
+      color: white;
+      padding: 5px 8px;
+      margin: 6px 0;
+      font-size: 14px;
+    }
+
+    input[type="text"] {
+      width: 180px;
+      padding: 5px;
+      margin: 6px 0;
+      border: 1px solid #aaa;
+      font-size: 14px;
+    }
+
+     input[type="submit"] {
+      display: block;
+      margin-left: auto;
+      margin-top: 10px;
+      padding: 6px 20px;
+      background-color: #1a3e6e;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #2a5ea0;
+    }
+
+    .form-row {
+      display: flex;
+      align-items: center;
+      margin: 4px 0;
+    }
+  </style>
+
+</head>
+
+<body>
+    
+    <form action="/protectaccess" method="post">
+    <fieldset>
+      <legend>Registration</legend>
+
+      <div class="form-row">
+        <label>Name</label>
+        <input type="text" name="name" />
+      </div>
+
+      <div class="form-row">
+        <label>Password</label>
+        <input type="text" name="pw" />
+      </div>
+
+      <div class="form-row">
+        <label>ID number</label>
+        <input type="text" name="IDnumber" />
+      </div>
+
+      <input type="submit" value="Submit" />
+    </fieldset>
+    </form>
+</body>
+</html>
